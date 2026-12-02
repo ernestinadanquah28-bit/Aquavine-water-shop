@@ -430,14 +430,6 @@ h1 {font-size: clamp(1.6rem, 3vw,2.1rem);}
   height: 100% !important;
   transform: none !important;
   object-fit: cover !important;
-}
-
-/* Turn perks into clean white cards */
-.perks {
-  background: transparent !important;
-  border: none !important;
-  padding: 0.5rem 0 2.5rem !important;
-}
 
 .perks-grid {
   display: grid !important;
@@ -453,4 +445,12 @@ h1 {font-size: clamp(1.6rem, 3vw,2.1rem);}
   box-shadow: 0 4px 15px rgba(15, 23, 42, 0.05) !important;
   text-align: left !important;
 }
-
+@media (max-width: 600px)  {
+    .fda-badge {
+        font-size: 9px !important;
+        line-height: 1.2 !important;
+        text-align: center !important;
+        overflow-wrap: break-word !important;
+        padding: 6px !important;
+    }
+}
